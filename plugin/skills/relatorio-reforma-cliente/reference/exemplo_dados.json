@@ -1,0 +1,20 @@
+{
+  "_comentario": "Exemplo real: GRUPO AQUARELLA TINTAS, competencia 06/2026. Percentuais em numero (58.03 = 58,03%), valores em reais.",
+
+  "pct_com_beneficio": 0.0,
+  "pct_sem_beneficio": 100.0,
+
+  "vendas_pf": 58.03,
+  "vendas_simples": 15.00,
+  "vendas_lucro": 26.97,
+
+  "compras_simples": 0.0,
+  "compras_lucro": 100.0,
+
+  "media_unificado": 9719.84,
+  "media_hibrido": 32237.77,
+
+  "anos": [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033],
+  "serie_unificado": [0, 6025, 6025, 7332, 8526, 9891, 11255, 18985],
+  "serie_hibrido": [0, 22278, 22335, 22957, 24540, 27140, 31890, 74524]
+}

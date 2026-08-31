@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  :root{
+    --gold:#C9A227; --gold-d:#8C7318; --gold-l:#E8C55C;
+    --gray:#4F4F4E; --gray2:#6E6E6D;
+    --cream:#FBF8F0; --cream2:#F4EFE0; --line:#E3DCC7;
+  }
+  @page{
+    size:A4; margin:18mm 16mm 20mm 16mm;
+    @bottom-center{
+      content:"Cesar & Rodrigues Consultoria Contábil  ·  página " counter(page) " de " counter(pages);
+      font-family:"DejaVu Sans",sans-serif; font-size:7pt; color:#9A9384;
+    }
+  }
+  @page:first{ margin-top:14mm; }
+  body{font-family:"DejaVu Sans",Arial,sans-serif; font-size:9.4pt; line-height:1.6; color:var(--gray);}
+  p{margin:0 0 9px 0;}
+
+  .header{text-align:center; border-bottom:2.5px solid var(--gold); padding-bottom:10px; margin-bottom:16px;}
+  .header img{width:74mm;}
+  .contatos{margin-top:7px; font-size:8pt; color:var(--gray2);}
+  .contatos span{color:var(--gold-d); font-weight:bold;}
+
+  h1{font-size:15pt; color:var(--gray); margin:0 0 4px 0; line-height:1.25;}
+  .sub{font-size:9pt; color:var(--gray2); margin-bottom:10px;}
+  h1 .rule{display:block; height:3px; width:46mm; background:var(--gold); margin-top:8px;}
+  h2{font-size:11.5pt; color:var(--gold-d); margin:20px 0 8px 0; padding-bottom:4px;
+     border-bottom:1px solid var(--line);}
+  h3{font-size:9.8pt; color:var(--gray); margin:14px 0 5px 0;}
+
+  .ficha{background:var(--cream); border-left:4px solid var(--gold); padding:10px 14px; margin-bottom:6px;}
+  .ficha table{width:100%; border-collapse:collapse; font-size:8.6pt;}
+  .ficha td{padding:2px 0; vertical-align:top;}
+  .ficha td.k{width:47%; font-weight:bold; color:var(--gray);}
+  .ficha td.v{color:var(--gray2);}
+
+  table.dados{width:100%; border-collapse:collapse; font-size:8.4pt; margin:8px 0 12px;}
+  table.dados th{background:var(--gold); color:#fff; font-weight:bold; padding:6px 7px;
+                 text-align:center; border:1px solid var(--gold-d);}
+  table.dados td{padding:5px 7px; border:1px solid var(--line); color:var(--gray2);}
+  table.dados tbody tr:nth-child(even){background:var(--cream);}
+  table.dados td.c{text-align:center;}
+  table.aliq td:first-child{font-weight:bold; color:var(--gray); background:var(--cream2);}
+  table.dados tr.total td{background:var(--cream2); font-weight:bold; color:var(--gray);}
+
+  ul{margin:4px 0 10px 0; padding-left:16px;}
+  li{margin-bottom:4px;}
+
+  .resumo{background:var(--cream2); border:1px solid var(--gold-l); border-left:5px solid var(--gold);
+          padding:12px 15px; margin:12px 0 4px;}
+  .resumo .t{font-size:10.5pt; font-weight:bold; color:var(--gold-d); margin-bottom:6px;}
+  .resumo ul{margin:0; padding-left:16px;}
+  .resumo li{font-size:9pt;}
+
+  .destaque{background:var(--cream); border-left:4px solid var(--gold);
+            padding:9px 13px; margin:10px 0; font-size:9pt;}
+  .nota{background:#F7F6F3; border-left:4px solid var(--gray2); padding:9px 13px;
+        margin:10px 0; font-size:8.5pt; color:var(--gray2);}
+
+  .ressalva{background:#FDFCF8; border:1px solid var(--line); border-left:5px solid var(--gray2);
+            padding:10px 14px; margin:8px 0; font-size:7.8pt; color:var(--gray2); text-align:justify; line-height:1.5;}
+  .ressalva p{margin:0 0 6px 0;}
+  .ressalva p:last-child{margin-bottom:0;}
+  .ressalva b{color:var(--gray);}
+
+  .local{margin-top:12px; margin-bottom:0; font-size:8.6pt; color:var(--gray2);}
+  .rodape{margin-top:9px; border-top:2px solid var(--gold); padding-top:6px;
+          font-size:7.5pt; color:var(--gray2); text-align:center; line-height:1.45;}
+  .rodape a{color:var(--gold-d); text-decoration:none;}
+  .rodape b{color:var(--gray); letter-spacing:.3px;}
+  table.assina{width:100%; margin-top:16px; border-collapse:collapse; font-size:8.2pt;}
+  table.assina td{width:50%; text-align:center; padding:0 10px; color:var(--gray);}
+  table.assina span{color:var(--gray2); font-size:7.6pt;}
+
+  figure{margin:8px 0 12px; text-align:center;}
+  figure img{width:100%;}
+
+  .assinatura{margin-top:16px; border-top:2.5px solid var(--gold); padding-top:12px;
+              font-size:8.6pt; color:var(--gray2);}
+  .assinatura .nome{font-size:10pt; font-weight:bold; color:var(--gray); letter-spacing:.3px;}
+  .assinatura b{color:var(--gray);}
+  .assinatura a{color:var(--gold-d); text-decoration:none;}
+  .avoid{page-break-inside:avoid;}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <img src="logo_header.png" alt="Cesar &amp; Rodrigues Consultoria Contábil">
+  <div class="contatos">
+    <span>Contato:</span> tiago@cesarerodrigues.com.br &nbsp;|&nbsp; andre@cesarerodrigues.com.br
+  </div>
+</div>
+
+<h1>Reforma Tributária: o que muda para a sua empresa</h1>
+<div class="sub">Estudo comparativo entre continuar no Simples Nacional “fechado” (DAS) ou passar a recolher
+CBS e IBS por fora — {{EMPRESA}}<span class="rule"></span></div>
+
+<div class="ficha">
+<table>
+  <tr><td class="k">Empresa:</td><td class="v">{{EMPRESA}}</td></tr>
+  <tr><td class="k">Cenário analisado:</td><td class="v">{{CENARIO}}</td></tr>
+  <tr><td class="k">Mês usado como base:</td><td class="v">{{COMPETENCIA}}</td></tr>
+  <tr><td class="k">Faturamento do mês:</td><td class="v">{{FATURAMENTO}}</td></tr>
+  <tr><td class="k">Compras do mês:</td><td class="v">{{COMPRAS_TOTAL}}</td></tr>
+  <tr><td class="k">Vendas para o exterior:</td><td class="v">{{EXPORTACAO}}</td></tr>
+  <tr><td class="k">Produtos com Imposto Seletivo:</td><td class="v">{{IMPOSTO_SELETIVO}}</td></tr>
+  <tr><td class="k">Data do estudo:</td><td class="v">{{DATA_ESTUDO}}</td></tr>
+  <tr><td class="k">Origem dos números:</td><td class="v">Simulador do Simples Nacional, alimentado com as informações
+      fiscais e contábeis fornecidas pela empresa (ver item 8)</td></tr>
+</table>
+</div>
+
+<div class="resumo avoid">
+  <div class="t">Resumo em 1 minuto</div>
+  <ul>
+    <li>A partir de 2027 os impostos sobre venda mudam de nome e de forma de cálculo. Sua empresa vai
+        precisar <b>escolher entre duas formas de pagar</b>.</li>
+    <li><b>Opção A — continuar pagando tudo dentro do DAS</b> (guia única do Simples): custo médio de
+        <b>{{MEDIA_A}} por ano</b>.</li>
+    <li><b>Opção B — pagar os novos impostos por fora do DAS</b>: custo médio de
+        <b>{{MEDIA_B}} por ano</b>.</li>
+    <li>Ou seja, a Opção B custaria <b>{{DIFERENCA_PCT}} a mais</b> — cerca de <b>{{DIFERENCA_ARREDONDADA}} a mais por ano</b>.</li>
+    <!-- VARIAVEL: recomendacao conforme a matriz em reference/padrao_analise.md -->
+    {{RESUMO_RECOMENDACAO}}
+    <li>Os números partem <b>das informações que a empresa nos forneceu</b>. Se houver dado desatualizado
+        ou operação não informada, o resultado muda — detalhes no <b>item 8</b>.</li>
+  </ul>
+</div>
+
+<h2>1. O que está mudando, em palavras simples</h2>
+<p>A Lei Complementar nº 214/2025 (a “Reforma Tributária”) muda a forma como o Brasil cobra imposto
+sobre vendas. Cinco impostos que existem hoje serão substituídos por dois novos:</p>
+<table class="dados avoid">
+  <thead><tr><th style="text-align:left">Como é hoje</th><th style="text-align:left">Como vai ficar</th><th style="text-align:left">Quem cobra</th></tr></thead>
+  <tbody>
+    <tr><td>PIS e COFINS</td><td><b>CBS</b> — Contribuição sobre Bens e Serviços</td><td>Governo Federal</td></tr>
+    <tr><td>ICMS e ISS</td><td><b>IBS</b> — Imposto sobre Bens e Serviços</td><td>Estados e Municípios</td></tr>
+    <tr><td>IPI (parte)</td><td><b>IS</b> — Imposto Seletivo (só para produtos específicos, como bebidas e cigarros)</td><td>Governo Federal</td></tr>
+  </tbody>
+</table>
+<p>A mudança acontece aos poucos, entre <b>2026 e 2033</b>. Nesse período os impostos antigos vão
+diminuindo e os novos vão aumentando, até a virada completa em 2033.</p>
+
+<div class="destaque">
+  <b>O que é “crédito de imposto”?</b><br>
+  No novo sistema, quando uma empresa compra de outra, ela pode descontar o imposto que veio na nota
+  de compra do imposto que ela tem a pagar. Isso se chama crédito. Só que <b>quem está no Simples Nacional
+  pagando tudo dentro do DAS gera pouco crédito para o cliente</b>. Por isso surge a escolha explicada a seguir.
+</div>
+
+<h2>2. As duas opções que a sua empresa vai ter</h2>
+<table class="dados avoid">
+  <thead><tr><th style="text-align:left">&nbsp;</th><th style="text-align:left">Opção A — continuar no DAS</th><th style="text-align:left">Opção B — pagar por fora do DAS</th></tr></thead>
+  <tbody>
+    <tr><td><b>Como funciona</b></td><td>Você continua pagando tudo em uma guia só, como hoje.</td><td>CBS e IBS saem do DAS e passam a ser apurados e pagos separadamente.</td></tr>
+    <tr><td><b>Imposto que você paga</b></td><td>Menor</td><td>Maior</td></tr>
+    <tr><td><b>Crédito que você passa ao cliente</b></td><td>Pequeno</td><td>Integral (cheio)</td></tr>
+    <tr><td><b>Crédito das suas compras</b></td><td>Não aproveita</td><td>Aproveita</td></tr>
+    <tr><td><b>Trabalho e custo administrativo</b></td><td>Baixo</td><td>Maior (mais controles e obrigações)</td></tr>
+    <tr><td><b>Para quem costuma valer</b></td><td>Quem vende para consumidor final e para empresas do Simples</td><td>Quem vende muito para grandes empresas que exigem crédito</td></tr>
+  </tbody>
+</table>
+
+<h2>3. As alíquotas usadas na simulação</h2>
+<p>Estes são os percentuais previstos para cada ano da transição. São <b>estimativas oficiais ainda em
+regulamentação</b> e podem mudar:</p>
+<table class="dados aliq avoid">
+  <thead>
+    <tr><th style="text-align:left">Imposto</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th><th>2032</th><th>2033</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>CBS (federal)</td><td class="c">8,4%</td><td class="c">8,4%</td><td class="c">8,5%</td><td class="c">8,5%</td><td class="c">8,5%</td><td class="c">8,5%</td><td class="c">8,5%</td></tr>
+    <tr><td>IBS — Estado</td><td class="c">0,05%</td><td class="c">0,05%</td><td class="c">1,6%</td><td class="c">3,2%</td><td class="c">4,8%</td><td class="c">6,4%</td><td class="c">16%</td></tr>
+    <tr><td>IBS — Município</td><td class="c">0,05%</td><td class="c">0,05%</td><td class="c">0,25%</td><td class="c">0,5%</td><td class="c">0,75%</td><td class="c">1%</td><td class="c">2,5%</td></tr>
+    <tr><td>IS (Seletivo)</td><td class="c">0%</td><td class="c">0%</td><td class="c">0%</td><td class="c">0%</td><td class="c">0%</td><td class="c">0%</td><td class="c">0%</td></tr>
+  </tbody>
+</table>
+<p>Repare que <b>o peso maior vem em 2033</b>, quando o IBS chega ao percentual cheio. É por isso que os
+gráficos mostram um salto grande no último ano.</p>
+
+<h2>4. O perfil da sua empresa</h2>
+
+<h3>4.1. Seu faturamento não tem benefício fiscal</h3>
+<figure class="avoid"><img src="d_beneficio.png" alt="Divisão do faturamento"></figure>
+<!-- VARIAVEL -->
+{{LEITURA_BENEFICIO}}
+
+<h3>4.2. Para quem você vende</h3>
+<figure class="avoid"><img src="d_clientes.png" alt="Perfil de clientes"></figure>
+<table class="dados avoid">
+  <thead><tr><th style="text-align:left">Tipo de cliente</th><th>% das vendas</th><th>Valor no mês</th><th style="text-align:left">Esse cliente usa crédito?</th></tr></thead>
+  <tbody>
+    <tr><td>Pessoas físicas (consumidor final)</td><td class="c">{{PCT_VENDAS_PF}}</td><td class="c">{{VL_VENDAS_PF}}</td><td>Não</td></tr>
+    <tr><td>Empresas do Simples / MEI</td><td class="c">{{PCT_VENDAS_SIMPLES}}</td><td class="c">{{VL_VENDAS_SIMPLES}}</td><td>Pouco</td></tr>
+    <tr><td>Empresas do Lucro Real / Presumido</td><td class="c">{{PCT_VENDAS_LUCRO}}</td><td class="c">{{VL_VENDAS_LUCRO}}</td><td>Sim</td></tr>
+  </tbody>
+</table>
+<!-- VARIAVEL -->
+{{LEITURA_CLIENTES}}
+
+<h3>4.3. De quem você compra</h3>
+<figure class="avoid"><img src="d_fornec.png" alt="Perfil de fornecedores"></figure>
+<table class="dados avoid">
+  <thead><tr><th style="text-align:left">Tipo de fornecedor</th><th>% das compras</th><th>Valor no mês</th></tr></thead>
+  <tbody>
+    <tr><td>Fornecedores do Simples Nacional</td><td class="c">{{PCT_FORN_SIMPLES}}</td><td class="c">{{VL_FORN_SIMPLES}}</td></tr>
+    <tr><td>Fornecedores do Lucro Real / Presumido</td><td class="c">{{PCT_FORN_LUCRO}}</td><td class="c">{{VL_FORN_LUCRO}}</td></tr>
+  </tbody>
+</table>
+<!-- VARIAVEL -->
+{{LEITURA_FORNECEDORES}}
+
+<h2>5. Quanto custaria cada caminho</h2>
+<figure class="avoid"><img src="d_media.png" alt="Custo médio anual por regime"></figure>
+
+<table class="dados avoid">
+  <thead><tr><th style="text-align:left">Indicador</th><th>Valor</th></tr></thead>
+  <tbody>
+    <tr><td>Custo médio por ano — continuar no DAS (Opção A)</td><td class="c">{{MEDIA_A}}</td></tr>
+    <tr><td>Custo médio por ano — pagar por fora do DAS (Opção B)</td><td class="c">{{MEDIA_B}}</td></tr>
+    <tr class="total"><td>Diferença por ano (quanto a Opção B custa a mais)</td><td class="c">{{DIFERENCA_VALOR}} &nbsp;(+{{DIFERENCA_PCT}})</td></tr>
+    <tr><td>Vendas para empresas do Lucro Real/Presumido</td><td class="c">{{PCT_VENDAS_LUCRO}}</td></tr>
+    <tr><td>Vendas para empresas do Simples/MEI</td><td class="c">{{PCT_VENDAS_SIMPLES}}</td></tr>
+    <tr><td>Compras de fornecedores do Simples Nacional</td><td class="c">{{PCT_FORN_SIMPLES}}</td></tr>
+  </tbody>
+</table>
+
+<figure class="avoid"><img src="d_linha.png" alt="Comparativo ano a ano"></figure>
+<p>O gráfico acima mostra o custo <b>ano a ano</b>. Nos primeiros anos a diferença já existe, mas é em
+<b>2033</b> que ela fica muito grande, porque é quando o IBS entra com o percentual cheio.</p>
+
+<div class="nota avoid">
+  <b>Importante sobre esses números:</b> a simulação calcula o imposto a pagar, mas ainda <b>não desconta
+  o crédito das compras</b> que a empresa teria na Opção B. Como todas as compras ({{COMPRAS_TOTAL}} no mês)
+  vêm de fornecedores que geram crédito, o custo real da Opção B seria <b>um pouco menor</b> do que o
+  mostrado. Esse cálculo precisa ser feito à parte — mesmo assim, a diferença continuaria grande a favor
+  da Opção A.
+</div>
+
+<h2>6. O que isso significa na prática</h2>
+<!-- VARIAVEL: argumentos dos dois lados, conforme padrao_analise.md -->
+{{ANALISE_PRATICA}}
+
+<div class="destaque avoid">
+  <b>Ponto de atenção:</b> o mercado ainda vai se ajustar. É possível que, a partir de 2027, alguns
+  clientes empresas comecem a pedir desconto no preço para compensar o crédito que deixam de receber.
+  Se isso acontecer com frequência, refazemos a conta.
+</div>
+
+<h2>7. Próximos passos que recomendamos</h2>
+<!-- VARIAVEL: escolher do banco em reference/padrao_analise.md -->
+{{PROXIMOS_PASSOS}}
+
+<h2>8. Base das informações e responsabilidades</h2>
+<div class="ressalva avoid">
+  <p><b>De onde vêm os números deste estudo.</b> Todos os cálculos foram feitos exclusivamente a partir
+  das informações fiscais e contábeis <b>fornecidas pela empresa</b> ao escritório — notas fiscais,
+  faturamento declarado, cadastro de clientes e fornecedores, classificação fiscal dos produtos e demais
+  documentos entregues para escrituração. O escritório <b>não realizou auditoria, conferência física ou
+  validação independente</b> desses dados.</p>
+
+  <p><b>Responsabilidade pela veracidade dos dados.</b> A exatidão, a integridade e a atualização das
+  informações prestadas são de <b>responsabilidade exclusiva da empresa e de seus representantes legais</b>,
+  nos termos do art. 1.177 do Código Civil e da NBC PG 100. Caso existam operações não informadas,
+  documentos não entregues, cadastros desatualizados (especialmente o regime tributário dos clientes e
+  fornecedores) ou classificação fiscal incorreta de produtos, <b>os resultados aqui apresentados podem
+  se alterar de forma significativa</b>.</p>
+
+  <p><b>Natureza do documento.</b> Trata-se de um <b>estudo projetivo de caráter orientativo</b>, elaborado
+  com base na legislação e nas alíquotas de referência conhecidas até <b>julho de 2026</b>. A regulamentação
+  da Lei Complementar nº 214/2025 ainda está em andamento, e alíquotas, regras de transição e critérios de
+  crédito poderão ser alterados pelos órgãos competentes. Este documento <b>não constitui apuração
+  definitiva de tributos</b> nem garantia de resultado financeiro futuro.</p>
+
+  <p><b>Decisão final.</b> A escolha do regime tributário é <b>ato de gestão privativo da empresa</b>. O papel
+  do escritório é fornecer as informações técnicas necessárias para essa decisão. O escritório não se
+  responsabiliza por resultados decorrentes de decisões tomadas com base em dados incompletos, incorretos
+  ou não informados tempestivamente, nem por alterações legislativas posteriores à data deste estudo.</p>
+
+  <p><b>Revisão.</b> Havendo mudança relevante na legislação, no perfil de clientes e fornecedores ou no
+  faturamento da empresa, este estudo deve ser refeito. Solicitamos que qualquer informação divergente do
+  aqui apresentado seja comunicada ao escritório para correção.</p>
+</div>
+
+<div class="nota avoid">
+  <b>Ciência do cliente.</b> Ao receber este relatório, a empresa declara estar ciente de que as conclusões
+  refletem os dados por ela fornecidos e de que se responsabiliza pela veracidade e integralidade dessas
+  informações.
+</div>
+
+<p class="local">{{CIDADE_DATA}}</p>
+
+<table class="assina avoid">
+  <tr>
+    <td>____________________________________<br><span>Cesar &amp; Rodrigues Consultoria Contábil</span></td>
+    <td>____________________________________<br><span>{{EMPRESA}} — Representante legal</span></td>
+  </tr>
+</table>
+
+<div class="rodape avoid">
+  <b>CESAR &amp; RODRIGUES CONSULTORIA CONTÁBIL</b> &nbsp;·&nbsp; Travessa Reinaldo de Brito, 53, Centro, Itajaí/SC<br>
+  <a href="mailto:tiago@cesarerodrigues.com.br">tiago@cesarerodrigues.com.br</a> &nbsp;|&nbsp;
+  <a href="mailto:andre@cesarerodrigues.com.br">andre@cesarerodrigues.com.br</a> &nbsp;·&nbsp;
+  Estamos à disposição para apresentar este estudo pessoalmente.
+</div>
+
+</body>
+</html>

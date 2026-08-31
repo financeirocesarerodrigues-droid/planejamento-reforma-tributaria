@@ -1,0 +1,17 @@
+{
+  "name": "cesar-rodrigues",
+  "owner": {
+    "name": "Cesar & Rodrigues Consultoria Contábil"
+  },
+  "metadata": {
+    "description": "Plugins internos do escritório Cesar & Rodrigues Consultoria Contábil"
+  },
+  "plugins": [
+    {
+      "name": "planejamento-reforma-tributaria",
+      "version": "0.1.0",
+      "source": "./plugin",
+      "description": "Planejamento Tributário para a Reforma (CBS/IBS/IS): importa dados do Domínio Sistemas, gera laudos para clientes PJ (Lucro Real/Presumido) e relatórios para clientes do Simples Nacional, além de consultoria sobre regimes tributários brasileiros."
+    }
+  ]
+}

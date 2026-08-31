@@ -1,0 +1,482 @@
+{
+ "escritorio": {
+  "nome": "Cesar & Rodrigues Consultoria Contábil",
+  "contato1": "tiago@cesarerodrigues.com.br",
+  "contato2": "andre@cesarerodrigues.com.br",
+  "endereco": "Travessa Reinaldo de Brito, 53, Centro, Itajaí/SC",
+  "cidade": "Itajaí (SC)"
+ },
+ "empresa": {
+  "nome": "BLK DO BRASIL COMERCIAL IMPORTADORA E EXPORTADORA LTDA",
+  "nome_curto": "BLK DO BRASIL COMERCIAL IMP. E EXP. LTDA",
+  "arquivo": "BLK",
+  "cnpj_linha": "05.275.075/0001-07 (RS) &nbsp;·&nbsp; 05.275.075/0002-80 (SC)",
+  "regime_descricao": "Lucro Real — PIS/COFINS não cumulativos · IPI (equiparada a industrial) · ICMS com Tratamento Tributário Diferenciado (TTD) de importação em Santa Catarina",
+  "regime_curto": "Lucro Real, com PIS/COFINS não cumulativos, IPI e ICMS com Tratamento Tributário Diferenciado de importação em Santa Catarina",
+  "atividade": "Importação e distribuição de consumíveis de solda e componentes industriais (marca própria BLK)",
+  "compras_linha": "R$ 5.552.407,29 — dos quais R$ 4.574.683,27 (82,4%) de importação",
+  "perfil_clientes": "praticamente 100% pessoa jurídica contribuinte — indústrias de implementos rodoviários, agrícolas e metalúrgicas",
+  "origem_numeros": "Balancete e DRE consolidados, relatório de Movimentação de Entrada e Saída (1.699 itens de saída), relatórios de entradas e saídas da matriz e da filial SC e consulta cadastral de clientes e fornecedores (ver item 10)"
+ },
+ "periodo": {
+  "rotulo": "Jan–Jun/2026",
+  "inicio": "01/01/2026",
+  "fim": "30/06/2026",
+  "meses": 6,
+  "arquivo": "JanJun_2026",
+  "data_estudo": "18/08/2026",
+  "data_extenso": "18 de agosto de 2026"
+ },
+ "regime": "lucro_real",
+ "dre": {
+  "receita_bruta": 9841039.5,
+  "devolucoes": 132500.35,
+  "ipi": 178475.72,
+  "icms": 213273.3,
+  "iss": 0.0,
+  "cofins": 367159.96,
+  "pis": 79712.36,
+  "credito_presumido_icms": 177689.99,
+  "contrapartidas_beneficio": 18103.34,
+  "cmv": 3663405.26,
+  "lair": 4293841.78,
+  "icms_destacado_vendas": 382665.36,
+  "iss_destacado_vendas": 0.0
+ },
+ "rotulos": {
+  "beneficio": "Crédito presumido de ICMS — TTD/SC",
+  "contrapartidas": "FUNDOSOCIAL e Fundo de Educação (contrapartidas do TTD)",
+  "beneficio_curto": "TTD"
+ },
+ "despesas_creditaveis": [
+  {
+   "nome": "Fretes e carretos",
+   "valor": 478418.5,
+   "credita_piscofins_hoje": true,
+   "obs": "Frete na operação de venda — já creditável"
+  },
+  {
+   "nome": "Serviços prestados por terceiros (adm. + vendas)",
+   "valor": 123074.75,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Honorários advocatícios",
+   "valor": 71460.0,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Manutenção e reparos",
+   "valor": 42400.0,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Honorários contábeis",
+   "valor": 27019.18,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Telefone / comunicação",
+   "valor": 25735.42,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Material de uso e consumo",
+   "valor": 23019.67,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Alimentação de empregados",
+   "valor": 22673.13,
+   "credita_piscofins_hoje": false,
+   "obs": "Art. 57 — crédito admitido"
+  },
+  {
+   "nome": "Assistência médica e social",
+   "valor": 16948.74,
+   "credita_piscofins_hoje": false,
+   "obs": "Art. 57 — crédito admitido"
+  },
+  {
+   "nome": "Manutenção de processamento de dados / software",
+   "valor": 14310.62,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Energia elétrica",
+   "valor": 4041.58,
+   "credita_piscofins_hoje": true,
+   "obs": "Já creditável"
+  },
+  {
+   "nome": "Aluguéis",
+   "valor": 3161.13,
+   "credita_piscofins_hoje": true,
+   "obs": "Já creditável (locador PJ)"
+  },
+  {
+   "nome": "Viagens e estadas",
+   "valor": 2031.12,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Comissões",
+   "valor": 2000.0,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  },
+  {
+   "nome": "Vale-transporte",
+   "valor": 628.18,
+   "credita_piscofins_hoje": false,
+   "obs": "Art. 57 — crédito admitido"
+  },
+  {
+   "nome": "Água e esgoto",
+   "valor": 178.95,
+   "credita_piscofins_hoje": false,
+   "obs": "Passa a gerar crédito integral"
+  }
+ ],
+ "premissas": {
+  "custo_capital": 0.15,
+  "prazo_ressarcimento_meses": 2,
+  "aliquota_2033": 0.265,
+  "aliquota_alternativa": 0.2791,
+  "aliquota_alternativa_fonte": "Estimativa CGIBS — Resolução nº 14, de 29/07/2026"
+ },
+ "produtos_ncm": [
+  [
+   "7229.20.00",
+   "Arame para solda MIG/MAG (aço)",
+   7660887.95,
+   336092.2,
+   130157.69,
+   600067.67,
+   229457.58
+  ],
+  [
+   "8482.10.10",
+   "Rolamentos de esferas",
+   604158.16,
+   25557.42,
+   9934.69,
+   45759.95,
+   45986.1
+  ],
+  [
+   "8311.20.00",
+   "Arame tubular para solda (E71T-1C)",
+   238849.2,
+   10402.28,
+   4119.29,
+   18973.76,
+   15636.12
+  ],
+  [
+   "8482.91.19",
+   "Esferas de aço para rolamentos",
+   145794.0,
+   5981.95,
+   2368.84,
+   10911.11,
+   11390.61
+  ],
+  [
+   "7315.12.10",
+   "Correntes de transmissão de precisão",
+   51503.5,
+   2167.69,
+   858.41,
+   3953.88,
+   7725.54
+  ],
+  [
+   "8482.20.10",
+   "Rolamentos de rolos cônicos",
+   18680.79,
+   948.12,
+   306.84,
+   1413.32,
+   1457.11
+  ],
+  [
+   "6804.22.11",
+   "Discos de corte abrasivos",
+   12458.3,
+   560.02,
+   212.67,
+   979.68,
+   0.0
+  ],
+  [
+   "8516.90.00",
+   "Motor síncrono redutor (partes)",
+   9400.0,
+   389.2,
+   154.12,
+   709.9,
+   940.0
+  ],
+  [
+   "8482.10.90",
+   "Rolamentos axiais de esferas",
+   6370.6,
+   270.19,
+   107.01,
+   492.83,
+   496.91
+  ],
+  [
+   "4010.32.00",
+   "Correias de transmissão",
+   4904.6,
+   206.58,
+   81.82,
+   376.81,
+   318.8
+  ],
+  [
+   "6805.30.90",
+   "Discos flap abrasivos",
+   1143.2,
+   54.1,
+   21.42,
+   98.67,
+   0.0
+  ],
+  [
+   "7315.19.00",
+   "Emendas para corrente",
+   222.5,
+   10.22,
+   4.05,
+   18.63,
+   21.7
+  ],
+  [
+   "8501.10.21",
+   "Motor elétrico (grill)",
+   211.6,
+   25.39,
+   3.07,
+   14.15,
+   13.75
+  ]
+ ],
+ "estabelecimentos": [
+  [
+   "Filial — Santa Catarina",
+   "R$ 9.724.886,68",
+   "98,72%",
+   "R$ 5.347.633,51",
+   "Concentra a importação (R$ 4.574.683,27) e o TTD"
+  ],
+  [
+   "Matriz — Rio Grande do Sul",
+   "R$ 126.594,64",
+   "1,28%",
+   "R$ 204.773,78",
+   "Estrutura administrativa; compras de serviços"
+  ],
+  [
+   "<b>Grupo</b>",
+   "R$ 9.851.481,32",
+   "100,00%",
+   "R$ 5.552.407,29",
+   "Já excluídas transferências e remessas"
+  ]
+ ],
+ "clientes": {
+  "titulo": "Top 10 clientes — filial SC (1º sem/2026)",
+  "vendas_totais": "R$ 9.851.481,32",
+  "linhas": [
+   [
+    "METHAL COMPANY INDUSTRIAL LTDA (PR)",
+    "R$ 449.365,70",
+    "Normal",
+    "Sim, integral"
+   ],
+   [
+    "BALDAN IMPLEMENTOS AGRICOLAS S/A (SP)",
+    "R$ 369.098,10",
+    "Normal",
+    "Sim, integral"
+   ],
+   [
+    "IND. DE CARROCERIAS METALICAS IBIPORA LTDA (PR)",
+    "R$ 217.937,78",
+    "Normal",
+    "Sim, integral"
+   ],
+   [
+    "ESTRADA IMPLEMENTOS RODOVIARIOS (RS)",
+    "R$ 206.727,18",
+    "Normal",
+    "Sim, integral"
+   ],
+   [
+    "PALMEIRA IMPLEMENTOS RODOVIARIOS LTDA (SC)",
+    "R$ 198.840,82",
+    "Normal",
+    "Sim, integral"
+   ],
+   [
+    "Demais 5 do Top 10 (MEGATEC, GSI, SECAMAQ, MULTIFORCA, NOMA)",
+    "R$ 783.632,95",
+    "Normal",
+    "Sim, integral"
+   ]
+  ],
+  "total": [
+   "<b>Top 10 da filial — 22,89% da receita da filial</b>",
+   "R$ 2.225.602,53",
+   "<b>100% normal</b>",
+   "<b>Nenhum optante do Simples</b>"
+  ],
+  "nota": "Na matriz, o Top 10 concentra <b>99,46%</b> das vendas e tem 4 clientes optantes do Simples Nacional (R$ 33.919,02, ou 26,94% do Top 10 da matriz). Como a matriz responde por apenas 1,28% do faturamento do grupo, isso não altera o quadro geral."
+ },
+ "compras": {
+  "linhas": [
+   [
+    "Importação — BLK PARTS URUGUAY SAS (CFOP 3102)",
+    "R$ 4.574.683,27",
+    "82,39%",
+    "Sim — crédito integral do IBS/CBS pago na importação"
+   ],
+   [
+    "Fretes e serviços de transporte (CFOP 1353/2933)",
+    "R$ 612.729,19",
+    "11,04%",
+    "Sim — crédito integral"
+   ],
+   [
+    "Serviços tributados (CFOP 1933/2933)",
+    "R$ 97.023,89",
+    "1,75%",
+    "Sim — inclusive advogado, contador e software"
+   ],
+   [
+    "Compras nacionais de mercadoria (CFOP 1102/2102)",
+    "R$ 63.197,16",
+    "1,14%",
+    "Sim"
+   ],
+   [
+    "Demais aquisições da matriz",
+    "R$ 204.773,78",
+    "3,69%",
+    "Sim, com exceção da folha"
+   ]
+  ],
+  "total": [
+   "<b>Total</b>",
+   "R$ 5.552.407,29",
+   "100,00%",
+   ""
+  ],
+  "nota": "Apenas <b>um</b> fornecedor do Top 10 é optante do Simples Nacional (F. PINOTTI LOGISTICA — R$ 42.000,00, 0,82% das compras). O que importa é que a <b>importação gera crédito integral</b> de IBS e CBS (LC 214/2025, arts. 63 e seguintes)."
+ },
+ "arquivos_origem": [
+  [
+   "Arquivo de origem",
+   "D. R. E. BLK 012026 A 062026.xls",
+   "Demonstração do Resultado consolidada do período"
+  ],
+  [
+   "Arquivo de origem",
+   "Balancete BLK 012026 A 062026.xls",
+   "Balancete consolidado"
+  ],
+  [
+   "Arquivo de origem",
+   "Movimentação de Entrada e Saída BLK 012026 A 062026.xls",
+   "1.699 itens de saída e 109 de entrada, com NCM, CFOP e tributos por item"
+  ],
+  [
+   "Período",
+   "01/01/2026 a 30/06/2026",
+   "Conforme cabeçalho dos relatórios"
+  ],
+  [
+   "Critério de vendas",
+   "CFOPs 5102, 6102, 6108, 6110, 6117 e 6119",
+   "Remessas, transferências e devoluções excluídas"
+  ],
+  [
+   "Critério de compras",
+   "CFOPs 1101, 1102, 1303, 1353, 1407, 1551, 1556, 1933, 2102, 2933 e 3102",
+   "Compras, serviços tomados, ativo e importação"
+  ],
+  [
+   "Base do IBS/CBS",
+   "Receita bruta - IPI - ICMS destacado remanescente",
+   "LC 214/2025, art. 12, § 2º"
+  ],
+  [
+   "Base de crédito",
+   "CMV + despesas creditáveis",
+   "LC 214/2025, arts. 47 a 57"
+  ],
+  [
+   "Alíquotas 2026",
+   "CBS 0,90% e IBS 0,10%",
+   "LC 214/2025, art. 348 — alíquotas-teste compensáveis"
+  ],
+  [
+   "Alíquotas 2027-2033",
+   "CBS 8,80%; IBS de 0,10% a 17,70%",
+   "EC nº 132/2023, arts. 125 a 133 do ADCT; teto de 26,50% no art. 348"
+  ],
+  [
+   "Benefícios de ICMS",
+   "Redução de 10%, 20%, 30% e 40% entre 2029 e 2032",
+   "ADCT, art. 128, § 1º"
+  ],
+  [
+   "Split payment",
+   "Recolhimento na liquidação financeira",
+   "LC 214/2025, arts. 31 a 35; ressarcimento nos arts. 39 a 41"
+  ],
+  [
+   "Imposto Seletivo",
+   "Não alcança os produtos da empresa",
+   "LC 214/2025, art. 409 e seguintes"
+  ],
+  [
+   "Escopo",
+   "Impacto da Reforma do consumo sobre o regime atual",
+   "Não avalia mudança de regime de IRPJ/CSLL"
+  ]
+ ],
+ "textos": {
+  "leitura_item1": "A empresa tem <b>margem alta</b> e <b>carga de consumo baixa</b>. Essa carga baixa não é acaso: ela vem de dois benefícios que a Reforma vai desmontar — o <b>crédito presumido do TTD</b> em Santa Catarina e a <b>alíquota interestadual de 4%</b> aplicável a mercadoria importada (Resolução do Senado Federal nº 13/2012).",
+  "mudancas_chave": [
+   [
+    "Crédito amplo",
+    "Hoje, no PIS/COFINS, a empresa só toma crédito de mercadoria para revenda, frete, energia e aluguel. Amanhã toma crédito de <b>tudo que compra para a atividade</b> — advogado, contador, software, telefone, manutenção, alimentação e plano de saúde dos empregados (LC 214/2025, arts. 47 a 57). Isso é ganho."
+   ],
+   [
+    "Imposto no destino e por fora",
+    "O IBS passa a ser devido no estado do <b>comprador</b>, com alíquota cheia, e é somado ao preço na nota (como o IPI hoje). Acaba a vantagem da alíquota interestadual de 4% da mercadoria importada, e acaba o crédito presumido do TTD."
+   ],
+   [
+    "Fim do imposto \"escondido\" no preço",
+    "Como o cliente da empresa é indústria contribuinte, ele desconta 100% do IBS/CBS da nota. O imposto maior <b>não encarece o produto para ele</b> — mas a negociação de preço vai mudar, porque o valor \"limpo\" da mercadoria ficará visível."
+   ]
+  ],
+  "leitura_clientes": "Este é <b>exatamente o oposto</b> do varejo. Quando o cliente é indústria contribuinte, o IBS e a CBS destacados na nota <b>não são custo para ele</b> — ele desconta 100%. Por isso o aumento nominal de imposto que aparece no item 6 é, em grande parte, <b>repassável</b>. O risco não é perder venda por preço; é perder <b>margem</b> na renegociação.",
+  "leitura_caixa": "A empresa <b>importa 82,39%</b> do que compra e paga o IBS/CBS <b>na entrada da mercadoria</b> (desembaraço), mas só recupera esse crédito quando vende. Ao mesmo tempo, o imposto da venda é retido na liquidação. <b>Este é o item que exige planejamento financeiro, não apenas fiscal.</b>"
+ },
+ "saida": {
+  "pasta": "."
+ }
+}
