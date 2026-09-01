@@ -1,6 +1,6 @@
 {
   "name": "planejamento-reforma-tributaria",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Ferramenta de Planejamento Tributário para a Reforma (CBS/IBS/IS) do escritório: importa dados do Domínio Sistemas, gera laudos para clientes PJ (Lucro Real/Presumido) e relatórios para clientes do Simples Nacional, além de consultoria sobre regimes tributários brasileiros.",
   "author": {
     "name": "Cesar & Rodrigues Consultoria Contábil"

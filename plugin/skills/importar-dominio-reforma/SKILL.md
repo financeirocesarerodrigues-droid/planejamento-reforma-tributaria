@@ -1,6 +1,6 @@
 ---
 name: importar-dominio-reforma
-description: "Importa Balancete, D.R.E., Movimentação de Entrada e Saída, SPED Fiscal/EFD-Contribuições e PGDAS-D exportados do Domínio Sistemas (Excel, texto ou PDF) e monta automaticamente os dados de entrada das skills laudo-reforma-pj e relatorio-reforma-cliente — a 'porta única' da ferramenta de Planejamento Tributário da Reforma."
+description: "Importa Balancete, D.R.E., Movimentação de Entrada e Saída, SPED Fiscal/EFD-Contribuições e PGDAS-D exportados do Domínio Sistemas (Excel, texto ou PDF) e monta automaticamente os dados de entrada das skills laudo-reforma-pj e relatorio-reforma-cliente — a 'porta única' da ferramenta de Planejamento Tributário da Reforma. Use sempre que o usuário anexar qualquer um desses arquivos brutos, mesmo sem escrever nada além de anexar — não espere um pedido explícito de laudo/relatório para acionar. Prefira esta skill a laudo-reforma-pj ou relatorio-reforma-cliente sempre que os arquivos anexados forem brutos do Domínio/PGDAS-D: ela decide sozinha se o cliente é PJ (Real/Presumido) ou Simples e já continua para a skill certa."
 ---
 
 # Importação Domínio -> Reforma Tributária
@@ -22,10 +22,11 @@ o centavo. E contra o PGDAS-D real da Samar (RPA, RBT12, composição do DAS).
 O usuário anexa (em qualquer combinação) arquivos do Domínio -- nomes típicos:
 `Balancete ... .xls`, `D. R. E. ... .xls`, `Movimentação de Entrada e Saída
 ... .xls`, `Entradas ... .xls`, `Saídas ... .xls`, um `.txt` de SPED Fiscal
-(EFD ICMS/IPI) ou EFD-Contribuições (PIS/COFINS), ou um PDF de `PGDAS-D` --
-e pede para gerar/atualizar o laudo ou relatório da Reforma Tributária de um
-cliente. Também dispara em "roda o simulador", "analisa esse cliente",
-"refaz o laudo desse mês".
+(EFD ICMS/IPI) ou EFD-Contribuições (PIS/COFINS), ou um PDF de `PGDAS-D`.
+**Isso já é gatilho suficiente por si só** -- não é preciso pedir nada em
+texto junto; anexar já significa "processa isso". Também dispara com pedido
+explícito: "roda o simulador", "analisa esse cliente", "refaz o laudo desse
+mês", "gera/atualiza o laudo ou relatório da Reforma para o cliente X".
 
 ## Passo 1 -- Descobrir o regime e escolher a rota
 
